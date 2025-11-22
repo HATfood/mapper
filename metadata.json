@@ -1,0 +1,7 @@
+{
+  "name": "Store Locator & Mapper",
+  "description": "A tool for sales teams to visualize active store addresses on an interactive map using Gemini's Maps Grounding capabilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
